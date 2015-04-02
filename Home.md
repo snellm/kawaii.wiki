@@ -1,1 +1,1 @@
-Under construction
+* [[Why use Kawaii?]]
