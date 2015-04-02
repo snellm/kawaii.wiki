@@ -1,0 +1,1 @@
+In Java, "microtyping" refers to replacing primitive type instances (such as String or Integer) with specific types that denote the role of the instance (such as Password or Age).
